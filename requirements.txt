@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+httpx
+pydantic
+pillow
+numpy
+trimesh
+rembg[cpu]
+google-genai
+openai
